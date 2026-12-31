@@ -5,6 +5,7 @@ import Topbar from './components/Topbar';
 import Dashboard from './components/Dashboard';
 import ExperimentDetail from './components/ExperimentDetail';
 import ProgressView from './components/ProgressView';
+import TutorWidget from './components/TutorWidget';
 
 export default function App() {
   const [view, setView] = useState('dashboard');
@@ -111,6 +112,7 @@ export default function App() {
       <div className={`toast${toastShow ? ' show' : ''}`} id="toast">
         {toastMsg}
       </div>
+      <TutorWidget experiment={EXPERIMENTS[current]} tab={tab} />
     </>
   );
 }
