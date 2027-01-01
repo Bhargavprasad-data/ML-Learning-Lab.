@@ -1,6 +1,6 @@
 # R24 Interactive Machine Learning Learning Lab
 
-An interactive undergraduate web portal for exploring 12 core Machine Learning laboratory experiments through browser-based visual playgrounds, mathematical explanations, algorithm workflows, pseudocode, curated references, and knowledge checks.   
+An interactive undergraduate web portal for exploring 12 core Machine Learning laboratory experiments through browser-based visual playgrounds, mathematical explanations, algorithm workflows, pseudocode, curated references, and knowledge checks. 
 
 ## Features
 
